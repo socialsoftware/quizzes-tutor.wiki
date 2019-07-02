@@ -10,8 +10,7 @@
 
 ```
 sudo apt update
-sudo apt install postgresql
-sudo apt install nodejs npm
+sudo apt install postgresql nodejs npm
 ```
 
 ## Create DB by loading dump
