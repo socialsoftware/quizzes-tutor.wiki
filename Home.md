@@ -5,8 +5,8 @@
 ## Instalation
 
 ### Install Postgresql for database(version 10.8)
-### Install Java 11    for API
-### Install Node.js    for frontend (version 10.15.3)
+### Install Java 11 for spring-boot API
+### Install Node.js for frontend (version 10.15.3)
 
 ```
 sudo apt update
