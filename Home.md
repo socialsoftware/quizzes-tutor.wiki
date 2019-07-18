@@ -1,49 +1,24 @@
-# Tutor System - Impress project
-
-![](http://gaips.inesc-id.pt/sapient/wp-content/uploads/2014/11/logo_inesc.png)
+# To run database creation pipeline
 
 ## Instalation
 
-### Install Postgresql for database(version 10.8)
-### Install Java 11 for spring-boot API
-### Install Node.js for frontend (version 10.15.3)
+### Install python3, pip and psycopg2
 
 ```
-sudo apt update
-sudo apt install postgresql nodejs npm
+sudo apt install python3-pip
+pip3 install psycopg2-binary
 ```
 
-## Create DB by loading dump
-
-Change to postgres user and create DB
-```
-sudo su -l postgres
-dropdb tutordb
-createdb tutordb
-```
-
-Create user to access db and load dump
-```
-psql tutordb
-CREATE USER your-username WITH SUPERUSER LOGIN PASSWORD 'yourpassword';
-psql tutordb < dump/tutordb.bak
-```
-
-## Run spring-boot API on http://localhost:8080
-
-Firstly, change as-tutor/spring-api/src/main/resources/application.properties
+### Install Java 8 and PDI
 
 ```
-cd spring-api
-mvn clean spring-boot:run
+download from https://sourceforge.net/projects/pentaho/files/Data%20Integration/7.1/pdi-ce-7.1.0.0-12.zip/download
 ```
 
-See documentation on http://localhost:8080/swagger-ui.html
+## Run
 
-## Run frontend on http://localhost:8081
-
+### Change run.sh file (java version, pentaho location)
 ```
-cd frontend
-npm i
-npm start
+chmod +x run.sh
+./run.sh
 ```
