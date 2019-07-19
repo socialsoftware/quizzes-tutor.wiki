@@ -1,5 +1,10 @@
 # Useful queries
 
+add entries
+```
+insert into answers (user_id, question_id, quiz_id, answer_date, option) values (614,2,4,'2019-03-03 00:00:00', 2)
+```
+
 view unique questions
 ```
 select count(*) from questions where new_id is null;
