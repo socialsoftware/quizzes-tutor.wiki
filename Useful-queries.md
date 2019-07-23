@@ -1,9 +1,16 @@
 psql tutordb
+
 createdb tutordb
+
 dropdb tutordb
+
 \q quit
-\d view tables
-\d answers view answer table info
+
+## tables
+\d view
+
+## view answer table info
+\d answers 
 
 
 # Useful queries
