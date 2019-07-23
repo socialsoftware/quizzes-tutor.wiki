@@ -1,3 +1,11 @@
+psql tutordb
+createdb tutordb
+dropdb tutordb
+\q quit
+\d view tables
+\d answers view answer table info
+
+
 # Useful queries
 
 add entries
