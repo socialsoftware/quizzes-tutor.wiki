@@ -68,3 +68,11 @@ Order students by percentage of correct questions
 ```
 select u.id, u.year, SUM(CASE WHEN o.correct = true THEN 1 ELSE 0 END) * 100 / count(*) as percentage, count(*) as total, SUM(CASE WHEN o.correct = true THEN 1 ELSE 0 END) as corrects from users as u, answers as a, options as o where o.option = a.option and a.question_id = o.question_id and u.id = a.user_id group by u.id order by percentage DESC;
 ```
+
+Like
+```
+select * from questions where content like '%Consider the following view%Builder case%';
+```
+
+
+
