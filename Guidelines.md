@@ -6,9 +6,10 @@ After forking this project, change your README.md badges to point to your reposi
 * For backend - [IntelliJ](https://www.jetbrains.com/idea/download) (There is an ultimate version freely available to students)
 * For frontend - [Webstorm](https://www.jetbrains.com/webstorm/download) (Free to students)
 
-### Plugins
-* Install SonarLint in IntelliJ
-* Install prettier in Webstorm
+### IDE Configuration
+* Make sure to use SonarLint in IntelliJ
+* Make sure to use prettier in your frontend IDE
+* To use Spring-boot live reload in IntelliJ go to File>Settings>Build, Execution, Deployment>Compiler and check "Build project automatically"
 
 ### SSH
 Always use ssh to clone, pull, push, etc. To configure ssh:
