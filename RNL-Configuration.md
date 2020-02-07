@@ -20,4 +20,4 @@ export PATH="$JAVA_HOME/bin:$PATH"
 ```
 * VS Code
 
-You can you VS code but make sure [prettier](https://www.codereadability.com/automated-code-formatting-with-prettier/) is well configured
+You can you VS code for frontend but make sure [prettier](https://www.codereadability.com/automated-code-formatting-with-prettier/) is well configured
