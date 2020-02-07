@@ -1,3 +1,3 @@
 * [Guidelines](Guidelines)
-* [RNL Setup](RNL Setup)
-* [Useful Queries](Useful Queries)
+* [RNL Configuration](RNL&#32;Configuration)
+* [Domain & CodeCoverage](Domain&#32;&&#32;CodeCoverage)
