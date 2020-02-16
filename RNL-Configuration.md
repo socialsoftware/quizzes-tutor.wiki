@@ -2,6 +2,7 @@
 * Creating database (its recommended to use a Docker container)
 ```
 setup-docker
+*execute the exports printed by the previous command*
 docker run -d \
 	--name postgres \
 	-p 5432:5432 \
@@ -12,6 +13,12 @@ docker run -d \
 	postgres:alpine
 ```
 ***Dont forget to change -v to the absolute path of your demo.sql file**
+
+To view tables:
+```
+docker ps
+docker exec -it CONTAINER ID psql tutordb -U engineer
+```
 
 * Setting correct java version (add them to .bashrc file so it executes everytime you open the console)
 ```
