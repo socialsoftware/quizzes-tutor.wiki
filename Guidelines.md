@@ -2,6 +2,8 @@
 After forking this project, change your README.md badges to point to your repository.
 **Code Coverage badge MUST be changed**
 
+To update your code coverage go to CODECOV_TOKEN[https://github.com/socialsoftware/quizzes-tutor/settings/secrets](https://github.com/socialsoftware/quizzes-tutor/settings/secrets)
+
 ### Recommend IDE:
 * For backend - [IntelliJ](https://www.jetbrains.com/idea/download) (There is an ultimate version freely available to students)
 * For frontend - [Webstorm](https://www.jetbrains.com/webstorm/download) (Free to students)
