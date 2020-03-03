@@ -2,7 +2,7 @@
 After forking this project, change your README.md badges to point to your repository.
 **Code Coverage badge MUST be changed**
 
-To update your code coverage go to [Codecov]https://codecov.io/gh/) activate your project, copy the Repository Upload Token and add it to [Secrets](https://github.com/socialsoftware/quizzes-tutor/settings/secrets) with the name CODECOV_TOKEN
+To update your code coverage go to [Codecov](https://codecov.io/gh/) activate your project, copy the Repository Upload Token and add it to [Secrets](https://github.com/socialsoftware/quizzes-tutor/settings/secrets) with the name CODECOV_TOKEN
 
 ### Recommend IDE:
 * For backend - [IntelliJ](https://www.jetbrains.com/idea/download) (There is an ultimate version freely available to students)
