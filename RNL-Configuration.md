@@ -3,10 +3,11 @@
 ```
 setup-docker
 *execute the exports printed by the previous command*
+place the demo.sql in /tmp 
 docker run -d \
 	--name postgres \
 	-p 5432:5432 \
-	-v ABSOLUTE PATH TO YOUR demo.sql:/docker-entrypoint-initdb.d/dump.sql \
+	-v /tmp/demo.sql:/docker-entrypoint-initdb.d/dump.sql \
 	-e POSTGRES_PASSWORD=password \
 	-e POSTGRES_USER=engineer \
 	-e POSTGRES_DB=tutordb \
