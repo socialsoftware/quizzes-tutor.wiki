@@ -1,4 +1,4 @@
-### Drop, Create, Load dump, Enter db, View Tables, View schema, Quiz
+### Drop, Create, Load dump, Enter db, View Tables, View schema, Quit
 ```
 dropdb tutordb
 createdb tutordb
