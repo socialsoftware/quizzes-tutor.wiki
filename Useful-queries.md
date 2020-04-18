@@ -9,6 +9,12 @@ psql tutordb
 \q
 ```
 
+### Create dump, Execute sql file
+```
+pg_dump tutordb > ./demo.sql
+psql tutordb -f ./migration.sql
+```
+
 ### Useful queries
 
 ```
