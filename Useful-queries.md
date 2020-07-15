@@ -124,5 +124,15 @@ select acronym, count from course_executions, (select course_execution_id, count
 -- Regexp_replace
 update questions set content = regexp_replace(title, '(AAAtesting)<script>alert\(1\)</script>()', '\1\2', 'g');
 
+-- Anonymize
+update users set name = 'anonymous';
+update courses set name = 'anonymous';
+update course_executions set acronym = 'anonymous';
+delete from question_answer_items where username like 'Demo-Stu%';
+update question_answer_items set username = users.id from users where question_answer_items.username = users.username;
+update users set username = 'anonymous';
+update questions set content = 'content';
+update questions set title = 'title';
+update options set content = 'option'; 
 
 ```
